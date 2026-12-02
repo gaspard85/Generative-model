@@ -55,18 +55,7 @@ Ce que j'en retiens :
 
 Pour chaque loi, la figure montre de gauche à droite : les données et les points générés, les trajectoires de l'ODE du bruit vers les données, la perte d'entraînement, et la distance selon le nombre de pas.
 
-## Utilisation
 
-```bash
-pip install -r requirements.txt
-
-python flow_matching.py                                   # deux gaussiennes en 2D
-python flow_matching.py --donnees deux_lunes
-python flow_matching.py --donnees deux_gaussiennes --dimension 10
-python flow_matching.py --help                            # tous les paramètres
-```
-
-Chaque exécution prend environ 15 secondes sur CPU et enregistre sa figure dans `figures/`.
 
 ## Limites et suites possibles
 
