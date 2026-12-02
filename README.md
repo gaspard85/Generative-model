@@ -51,7 +51,7 @@ Ce que j'en retiens :
 - **Les deux lunes demandent plus de pas.** La loi est courbée et étroite : la distance continue de baisser jusqu'à 100 pas. Il reste un écart avec la référence (0,08 contre 0,05), qui se voit sur la figure : quelques points générés tombent entre les deux lunes.
 - En dimension 2, la distance pour les gaussiennes remonte légèrement au-delà de 10 pas (0,30 → 0,32). L'écart est faible ; je ne l'ai pas encore expliqué.
 
-![Deux gaussiennes](figures/deux_gaussiennes_d2.png)
+
 
 Pour chaque loi, la figure montre de gauche à droite : les données et les points générés, les trajectoires de l'ODE du bruit vers les données, la perte d'entraînement, et la distance selon le nombre de pas.
 
