@@ -4,7 +4,7 @@ Implémentation en PyTorch d'un modèle de **Flow Matching** à chemin linéaire
 
 Référence principale : P. Holderrieth et E. Erives, *An Introduction to Flow Matching and Diffusion Models*, cours MIT 6.S184 ([site du cours](https://diffusion.csail.mit.edu/)).
 
-![Deux lunes](figures/deux_lunes_d2.png)
+
 
 ## Principe
 
